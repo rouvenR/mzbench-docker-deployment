@@ -30,7 +30,7 @@ RUN curl https://bootstrap.pypa.io/pip/2.7/get-pip.py -o get-pip.py \
 RUN cd / \
     && mkdir app \
     && cd app \
-    && git clone https://github.com/mzbench/mzbench \
+    && git clone https://github.com/rouvenR/mzbench \
     && cd mzbench \
     && git checkout $MZBENCH_REV \
     && pip install -r requirements.txt
@@ -39,7 +39,7 @@ RUN cd / \
     && git clone https://github.com/rouvenR/vmq_mzbench.git
 
 RUN cd /tmp && \
-    git clone https://github.com/erlang/rebar3.git && \
+    git clone https://github.com/rouvenR/rebar3.git && \
     cd rebar3 && \
     git checkout 3.15.2 && \
     ./bootstrap && \
